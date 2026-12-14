@@ -63,6 +63,9 @@ cd ~/FreeRTOS && git submodule update --init FreeRTOS/Source
 
 **Xcode:** відкрити `Lab1.xcodeproj` → **⌘R**. Вивід — у консолі Xcode (⇧⌘Y).
 
+Схема Xcode запускає програму **без дебагера**: lldb пропускає через себе кожен сигнал tick
+і спотворює вимірювання (джитер виходить у рази більшим). Не вмикайте «Debug executable» у схемі.
+
 **Термінал:**
 
 ```bash

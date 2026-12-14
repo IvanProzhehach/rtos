@@ -118,7 +118,7 @@ static void vMonitorTask( void * arg )
     }
 
     say( "\nlat = start - release (мс), jitter = max_lat - min_lat (мс)\n" );
-    exit( 0 );
+    vTaskEndScheduler();                          /* зупиняє tick і повертає з vTaskStartScheduler() */
 }
 
 int main( void )
@@ -132,6 +132,6 @@ int main( void )
                      &tasks[ k ], tasks[ k ].prio, &tasks[ k ].handle );
 
     xTaskCreate( vMonitorTask, "PRIV_Monitor", configMINIMAL_STACK_SIZE, NULL, configMAX_PRIORITIES - 2, NULL );
-    vTaskStartScheduler();
-    return EXIT_FAILURE;
+    vTaskStartScheduler();                        /* повертається після vTaskEndScheduler() */
+    return EXIT_SUCCESS;
 }
