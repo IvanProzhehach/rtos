@@ -6,6 +6,8 @@
 | Папка | Тема |
 |-------|------|
 | [`ЛР1`](ЛР1/) | Вступ у FreeRTOS. Періодичні задачі, `configUSE_TIME_SLICING` |
+| [`ЛР2`](ЛР2/) | Thread Local Storage Pointers (TLS) |
+| [`ЛР3`](ЛР3/) | Черги (Queues): Producer / Consumer |
 
 Кожна лабораторна — окремий проєкт на POSIX-порті FreeRTOS (macOS, Xcode або `make`).
 У репозиторії лише власний код; ядро FreeRTOS підключається з `~/FreeRTOS`.
