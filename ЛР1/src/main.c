@@ -1,12 +1,6 @@
 /*
- * ЛР1: Вступ у FreeRTOS, періодичні задачі. Варіант 14, Прожегач Іван (префікс PRIV_).
- *
- *   T1 = 13 + 14 mod 7 = 13 мс    C1 = 2 + 14 mod 3       = 4 мс
- *   T2 = 21 + 14 mod 5 = 25 мс    C2 = 3 + (14/3) mod 3   = 4 мс
- *   T3 = 34 + 14 mod 9 = 39 мс    C3 = 4 + (14/5) mod 3   = 6 мс
- *   14 mod 2 == 0  ->  τ1 > τ2 > τ3
- *
- * Перемикачі: LAB_EQUAL_PRIORITY (0/1) і configUSE_TIME_SLICING (0/1).
+ * ЛР1: Вступ у FreeRTOS. Варіант 14, Прожегач Іван.
+ * T = 13/25/39 мс, C = 4/4/6 мс, пріоритети τ1 > τ2 > τ3.
  */
 #include <stdarg.h>
 #include <stdio.h>
@@ -21,7 +15,7 @@
 #endif
 
 #define TEST_MS     1950   /* два гіперперіоди: НСК(13, 25, 39) = 975 мс */
-#define MAX_JOBS    160    /* τ1 за 1950 мс запускається 150 разів */
+#define MAX_JOBS    160
 
 typedef struct
 {
@@ -29,7 +23,7 @@ typedef struct
     TickType_t period, work;
     UBaseType_t prio;
     TaskHandle_t handle;
-    volatile TickType_t cpu;                      /* скільки тіків задача була на процесорі */
+    volatile TickType_t cpu;   /* скільки тіків задача була на процесорі */
     uint32_t jobs;
     TickType_t release[ MAX_JOBS ], start[ MAX_JOBS ], finish[ MAX_JOBS ];
 } ptask_t;
@@ -42,7 +36,7 @@ static ptask_t tasks[ 3 ] =
     { "PRIV_Tau3", 39, 6, P( 2 ) },
 };
 
-/* printf через write(): у POSIX-порті stdio з кількох задач може зависнути. */
+/* write() замість printf: у POSIX-порті stdio з кількох задач може зависнути. */
 static void say( const char * fmt, ... )
 {
     char buf[ 256 ];
@@ -53,7 +47,6 @@ static void say( const char * fmt, ... )
     write( STDOUT_FILENO, buf, n < ( int ) sizeof buf ? n : ( int ) sizeof buf - 1 );
 }
 
-/* Кожен tick (1 мс) додаємо тік задачі, яка зараз на процесорі. */
 void vApplicationTickHook( void )
 {
     TaskHandle_t cur = xTaskGetCurrentTaskHandle();
@@ -68,11 +61,11 @@ static void vPeriodicTask( void * arg )
 
     for( ;; )
     {
-        vTaskDelayUntil( &release, t->period );   /* чекаємо початку періоду */
+        vTaskDelayUntil( &release, t->period );
 
         TickType_t start = xTaskGetTickCount();
         TickType_t target = t->cpu + t->work;
-        while( t->cpu < target ) { }              /* "робота": Ci мс процесорного часу */
+        while( t->cpu < target ) { }   /* робота: C мс процесорного часу */
 
         if( t->jobs < MAX_JOBS )
         {
@@ -88,7 +81,7 @@ static void vMonitorTask( void * arg )
 {
     ( void ) arg;
     vTaskDelay( TEST_MS );
-    vTaskSuspendAll();                            /* зупиняємо задачі на час друку */
+    vTaskSuspendAll();
 
     say( "\n=== Лог (перші 8 запусків кожної задачі, час у tick = мс) ===\n" );
     for( int k = 0; k < 3; k++ )
@@ -118,7 +111,7 @@ static void vMonitorTask( void * arg )
     }
 
     say( "\nlat = start - release (мс), jitter = max_lat - min_lat (мс)\n" );
-    vTaskEndScheduler();                          /* зупиняє tick і повертає з vTaskStartScheduler() */
+    vTaskEndScheduler();
 }
 
 int main( void )
@@ -132,6 +125,6 @@ int main( void )
                      &tasks[ k ], tasks[ k ].prio, &tasks[ k ].handle );
 
     xTaskCreate( vMonitorTask, "PRIV_Monitor", configMINIMAL_STACK_SIZE, NULL, configMAX_PRIORITIES - 2, NULL );
-    vTaskStartScheduler();                        /* повертається після vTaskEndScheduler() */
+    vTaskStartScheduler();
     return EXIT_SUCCESS;
 }

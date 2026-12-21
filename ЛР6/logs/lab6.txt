@@ -1,0 +1,83 @@
+     1  [Monitor] LINK_UP
+     1  [Router] порт B: PING#1
+   101  [Router] порт A: PING#2
+   201  [Router] порт B: PING#3
+   301  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+   401  [Router] порт B: PING#5
+   501  [Router] порт A: PING#6
+   601  [Router] порт B: PING#7
+   701  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+   801  [Router] порт B: PING#9
+   901  [Router] порт A: PING#10
+  1001  [Router] порт B: PING#11
+  1101  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  1201  [Router] порт B: PING#13
+  1301  [Router] порт A: PING#14
+  1401  [Router] порт B: PING#15
+  1501  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  1601  [Router] порт B: PING#17
+  1701  [Router] порт A: PING#18
+  1801  [Router] порт B: PING#19
+  1901  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  2001  [Router] порт B: PING#21
+  2101  [Router] порт A: PING#22
+  2201  [Router] порт B: PING#23
+  2301  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  2401  [Router] порт B: PING#25
+  2501  [Router] порт A: PING#26
+  2601  [Router] порт B: PING#27
+  2701  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  2801  [Router] порт B: PING#29
+  2901  [Router] порт A: PING#30
+  3001  [Router] порт B: PING#31
+  3101  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  3401  [Router] порт B: PING#33
+  3501  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  3701  [Monitor] ROUTER_BUSY: message buffer повний, фрейм втрачено
+  3801  [Router] порт A: PING#34
+  3901  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  4001  [Monitor] ROUTER_BUSY: message buffer повний, фрейм втрачено
+  4101  [Monitor] ROUTER_BUSY: message buffer повний, фрейм втрачено
+  4201  [Router] порт B: PING#35
+  4301  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  4401  [Monitor] ROUTER_BUSY: message buffer повний, фрейм втрачено
+  4501  [Monitor] ROUTER_BUSY: message buffer повний, фрейм втрачено
+  4601  [Router] порт B: PING#37
+  4701  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  4801  [Monitor] ROUTER_BUSY: message buffer повний, фрейм втрачено
+  4901  [Monitor] ROUTER_BUSY: message buffer повний, фрейм втрачено
+  5001  [Router] порт B: PING#39
+  5021  [Router] порт B: PING#43
+  5041  [Router] порт B: PING#47
+  5061  [Router] порт B: PING#51
+  5101  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  5201  [Router] порт B: PING#53
+  5301  [Router] порт A: PING#54
+  5401  [Router] порт B: PING#55
+  5501  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  5601  [Router] порт B: PING#57
+  5701  [Router] порт A: PING#58
+  5801  [Router] порт B: PING#59
+  5901  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  6001  [Router] порт B: PING#61
+  6101  [Router] порт A: PING#62
+  6201  [Router] порт B: PING#63
+  6301  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  6401  [Router] порт B: PING#65
+  6501  [Router] порт A: PING#66
+  6601  [Router] порт B: PING#67
+  6701  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  6801  [Router] порт B: PING#69
+  6901  [Router] порт A: PING#70
+  7001  [Router] порт B: PING#71
+  7101  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  7201  [Router] порт B: PING#73
+  7301  [Router] порт A: PING#74
+  7401  [Router] порт B: PING#75
+  7501  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+  7601  [Router] порт B: PING#77
+  7701  [Router] порт A: PING#78
+  7801  [Router] порт B: PING#79
+  7901  [Monitor] FRAME_ERROR: немає стоп-байта, фрейм відкинуто
+
+Підсумок: прийнято=60  битих=20  втрачено=7

@@ -9,8 +9,8 @@
 
 /* ---- Планувальник ---------------------------------------------------- */
 #define configUSE_PREEMPTION                     1
-#ifndef configUSE_TIME_SLICING   /* можна задати ззовні: make EXTRA=-DconfigUSE_TIME_SLICING=0 */
-#define configUSE_TIME_SLICING                   1   /* Lab1: порівняти 1 і 0 */
+#ifndef configUSE_TIME_SLICING
+#define configUSE_TIME_SLICING                   1
 #endif
 #define configUSE_PORT_OPTIMISED_TASK_SELECTION  0
 #define configIDLE_SHOULD_YIELD                  1
@@ -32,16 +32,16 @@
 #define configCHECK_FOR_STACK_OVERFLOW           0
 
 /* ---- Синхронізація та зв'язок між задачами ------------------------- */
-#define configUSE_MUTEXES                        1   /* Lab4 */
+#define configUSE_MUTEXES                        1
 #define configUSE_RECURSIVE_MUTEXES              1
-#define configUSE_COUNTING_SEMAPHORES            1   /* Lab4 */
+#define configUSE_COUNTING_SEMAPHORES            1
 #define configUSE_QUEUE_SETS                     1
 #define configQUEUE_REGISTRY_SIZE                10
-#define configUSE_TASK_NOTIFICATIONS             1   /* Lab5 */
+#define configUSE_TASK_NOTIFICATIONS             1
 #define configTASK_NOTIFICATION_ARRAY_ENTRIES    3
 #define configNUM_THREAD_LOCAL_STORAGE_POINTERS  5   /* Lab2: TLS-слоти */
 
-/* ---- Програмні таймери (Lab5) --------------------------------------- */
+/* ---- Програмні таймери --------------------------------------- */
 #define configUSE_TIMERS                         1
 #define configTIMER_TASK_PRIORITY                ( configMAX_PRIORITIES - 1 )
 #define configTIMER_QUEUE_LENGTH                 20

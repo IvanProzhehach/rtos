@@ -1,0 +1,205 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		0D3C15E219CC92F07F0B12E2 /* main.c in Sources */ = {isa = PBXBuildFile; fileRef = 2E23F2D1DE43761E18D71806 /* main.c */; };
+		87FA8BB10039E05E02623565 /* freertos_kernel.c in Sources */ = {isa = PBXBuildFile; fileRef = 15FBA19B1419D6CEC339A401 /* freertos_kernel.c */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2E23F2D1DE43761E18D71806 /* main.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = main.c; sourceTree = "<group>"; };
+		15FBA19B1419D6CEC339A401 /* freertos_kernel.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = freertos_kernel.c; sourceTree = "<group>"; };
+		068E5C5B7DA5773A642BE10F /* FreeRTOSConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FreeRTOSConfig.h; sourceTree = "<group>"; };
+		0A92CAEECE524F480FA74EC5 /* Lab4 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Lab4; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		064CAE5AF75D97CBE8F8A89C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D0E411F2C4A253080263BA01 = {
+			isa = PBXGroup;
+			children = (
+				5225CC122ED5B5F07B3CCEA1 /* src */,
+				412DD3CC88EC23DAEFCEED6B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5225CC122ED5B5F07B3CCEA1 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				2E23F2D1DE43761E18D71806 /* main.c */,
+				068E5C5B7DA5773A642BE10F /* FreeRTOSConfig.h */,
+				15FBA19B1419D6CEC339A401 /* freertos_kernel.c */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		412DD3CC88EC23DAEFCEED6B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0A92CAEECE524F480FA74EC5 /* Lab4 */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FB9A4EC247331E02D481E95D /* Lab4 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB702A36CC98C9560F4AB126;
+			buildPhases = (
+				D29803A19B522021D6B59477 /* Sources */,
+				064CAE5AF75D97CBE8F8A89C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Lab4;
+			productName = Lab4;
+			productReference = 0A92CAEECE524F480FA74EC5 /* Lab4 */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ADA399D1E226013AC1A926E2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 92D9508B50F79974DDA4D1C5;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D0E411F2C4A253080263BA01;
+			productRefGroup = 412DD3CC88EC23DAEFCEED6B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FB9A4EC247331E02D481E95D /* Lab4 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D29803A19B522021D6B59477 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D3C15E219CC92F07F0B12E2 /* main.c in Sources */,
+				87FA8BB10039E05E02623565 /* freertos_kernel.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		11845659A90C40879BCE39FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		230E7C97C6FC089BC7EBED11 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_OPTIMIZATION_LEVEL = s;
+			};
+			name = Release;
+		};
+		5E02A8CA1C34878772C50421 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				FREERTOS_KERNEL = "$(HOME)/FreeRTOS/FreeRTOS/Source";
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/src",
+					"$(FREERTOS_KERNEL)",
+					"$(FREERTOS_KERNEL)/include",
+					"$(FREERTOS_KERNEL)/portable/ThirdParty/GCC/Posix",
+					"$(FREERTOS_KERNEL)/portable/ThirdParty/GCC/Posix/utils",
+				);
+				OTHER_LDFLAGS = "-pthread";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		29DFDC96A60405943510BE2A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				FREERTOS_KERNEL = "$(HOME)/FreeRTOS/FreeRTOS/Source";
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/src",
+					"$(FREERTOS_KERNEL)",
+					"$(FREERTOS_KERNEL)/include",
+					"$(FREERTOS_KERNEL)/portable/ThirdParty/GCC/Posix",
+					"$(FREERTOS_KERNEL)/portable/ThirdParty/GCC/Posix/utils",
+				);
+				OTHER_LDFLAGS = "-pthread";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		92D9508B50F79974DDA4D1C5 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				11845659A90C40879BCE39FC /* Debug */,
+				230E7C97C6FC089BC7EBED11 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CB702A36CC98C9560F4AB126 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E02A8CA1C34878772C50421 /* Debug */,
+				29DFDC96A60405943510BE2A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ADA399D1E226013AC1A926E2 /* Project object */;
+}

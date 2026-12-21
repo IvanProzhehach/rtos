@@ -32,16 +32,16 @@
 #define configCHECK_FOR_STACK_OVERFLOW           0
 
 /* ---- Синхронізація та зв'язок між задачами ------------------------- */
-#define configUSE_MUTEXES                        1   /* Lab4 */
+#define configUSE_MUTEXES                        1
 #define configUSE_RECURSIVE_MUTEXES              1
-#define configUSE_COUNTING_SEMAPHORES            1   /* Lab4 */
+#define configUSE_COUNTING_SEMAPHORES            1
 #define configUSE_QUEUE_SETS                     1
 #define configQUEUE_REGISTRY_SIZE                10
-#define configUSE_TASK_NOTIFICATIONS             1   /* Lab5 */
+#define configUSE_TASK_NOTIFICATIONS             1
 #define configTASK_NOTIFICATION_ARRAY_ENTRIES    3
-#define configNUM_THREAD_LOCAL_STORAGE_POINTERS  5   /* Lab2: TLS-слоти */
+#define configNUM_THREAD_LOCAL_STORAGE_POINTERS  5
 
-/* ---- Програмні таймери (Lab5) --------------------------------------- */
+/* ---- Програмні таймери --------------------------------------- */
 #define configUSE_TIMERS                         1
 #define configTIMER_TASK_PRIORITY                ( configMAX_PRIORITIES - 1 )
 #define configTIMER_QUEUE_LENGTH                 20
